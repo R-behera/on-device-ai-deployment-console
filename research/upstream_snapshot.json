@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "On-device AI across mobile, embedded and edge for PyTorch",
+    "nameWithOwner": "pytorch/executorch",
+    "stargazerCount": 4535,
+    "updatedAt": "2026-04-22T18:15:48Z",
+    "url": "https://github.com/pytorch/executorch"
+  },
+  "issues": [
+    {
+      "number": 19045,
+      "title": "Arm backend bug: `TOSAPartitioner.partition()` makes export order depend on Python hash randomization",
+      "url": "https://github.com/pytorch/executorch/issues/19045"
+    },
+    {
+      "number": 19027,
+      "title": "Debug Windows hangs",
+      "url": "https://github.com/pytorch/executorch/issues/19027"
+    },
+    {
+      "number": 19026,
+      "title": "Add Android benchmark scripts",
+      "url": "https://github.com/pytorch/executorch/issues/19026"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 19052,
+      "title": "Allow chunked prefill when num_prompt_tokens > max_seq_len",
+      "url": "https://github.com/pytorch/executorch/pull/19052"
+    },
+    {
+      "number": 19051,
+      "title": "Qualcomm AI Engine Direct - Adding QNN backend support for atan2 core ATen ops",
+      "url": "https://github.com/pytorch/executorch/pull/19051"
+    },
+    {
+      "number": 19050,
+      "title": "Enable test_qnn_delegate tests to run on PR (#19050)",
+      "url": "https://github.com/pytorch/executorch/pull/19050"
+    }
+  ]
+}
